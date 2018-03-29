@@ -7,5 +7,10 @@
 
 `python3 -m pip install matplotlib -v`
 
+3. sklearn
 
+`python3 -m pip install sklearn -v`
 
+4. scipy
+
+`python3 -m pip install scipy -v`
